@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приглашение на свадьбу — Анна & Иван</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+    <h1>Анна & Иван</h1>
+    <p>Приглашаем вас разделить с нами радость нашего дня 💍</p>
+    <div id="timer"></div>
+    <p class="date">22 августа 2026 — 16:30</p>
+</header>
+
+<section id="about">
+    <h2>О событии</h2>
+    <p>Мы будем счастливы видеть вас в этот особенный день</p>
+</section>
+
+<section id="program">
+    <h2>Программа дня</h2>
+    <ul>
+        <li><strong>16:30</strong> — Начало церемонии</li>
+        <li><strong>17:00</strong> — Банкет</li>
+        <li><strong>19:00</strong> — Праздничная программа</li>
+        <li><strong>23:00</strong> — After Party</li>
+    </ul>
+</section>
+
+<section id="location">
+    <h2>Место проведения</h2>
+    <div class="map-container">
+        <iframe src="https://www.google.com/maps" loading="lazy"></iframe>
+    </div>
+    <p>Укажите адрес площадки</p>
+</section>
+
+<section id="dresscode">
+    <h2>Дресс-код</h2>
+    <p>Стиль — элегантный, пастельные тона 🌸</p>
+</section>
+
+<section id="rsvp">
+    <h2>Подтвердите присутствие</h2>
+    <form id="rsvp-form">
+        <input type="text" name="name" placeholder="Ваше имя" required>
+        <input type="email" name="email" placeholder="Ваш email" required>
+        <select name="attend" required>
+            <option value="">Вы придете?</option>
+            <option value="yes">Да</option>
+            <option value="no">Нет</option>
+        </select>
+        <button type="submit">Отправить</button>
+    </form>
+    <p id="rsvp-message"></p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Анна & Иван</p>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>
